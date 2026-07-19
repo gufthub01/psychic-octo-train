@@ -1,0 +1,1135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+/* Smooth Scrolling */
+
+html{
+    scroll-behavior:smooth;
+}
+/* AEVON Brand Colors Start */
+
+:root {
+
+    --primary: #00ffff;
+    --background: #050505;
+    --card: #111111;
+    --text: #ffffff;
+    --muted: #cccccc;
+
+}
+
+/* AEVON Brand Colors End */
+body{
+    background:#050505;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+header {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #000000, #1a1a2e);
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 80px;
+    letter-spacing: 12px;
+    margin: 0;
+}
+
+header p {
+    font-size: 22px;
+    color: #cccccc;
+    margin-top: 20px;
+}
+
+section {
+    margin: 30px;
+    padding: 35px;
+    background: #111;
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+section h2 {
+    font-size: 32px;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #cccccc;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #000;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #00ffff;
+}
+/* AEVON Navigation Bar Start */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+background: var(--background);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #00ffff;
+}
+
+/* AEVON Navigation Bar End */
+/* AEVON Premium Button Start */
+
+.btn {
+    margin-top: 30px;
+    padding: 15px 35px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00ffff;
+    transform: scale(1.05);
+}
+
+/* AEVON Premium Button End */
+/* AEVON Services Design Start */
+
+.services {
+    text-align: center;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 250px;
+    padding: 25px;
+    background: #181818;
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+.card h3 {
+    font-size: 22px;
+}
+
+.card p {
+color: var(--muted);
+    line-height: 1.5;
+}
+
+/* AEVON Services Design End */
+/* AEVON About & Vision Design Start */
+
+.about,
+.vision {
+    text-align: center;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.about p,
+.vision p {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* AEVON About & Vision Design End */
+/* AEVON Contact & Footer Start */
+
+.contact {
+    text-align: center;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 35px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #00ffff;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--background);
+    margin-top: 40px;
+}
+
+footer p {
+    color: #aaa;
+}
+
+/* AEVON Contact & Footer End */
+/* AEVON Mobile Responsive Start */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        padding: 0;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 50px;
+        letter-spacing: 6px;
+    }
+
+    header p {
+        font-size: 18px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 25px;
+    }
+
+    .service-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+}
+
+/* AEVON Mobile Responsive End */
+/* AEVON Premium Animation Start */
+
+/* Page Load Animation */
+header,
+section {
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Card Hover Effect */
+.card {
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+/* Button Glow Effect */
+.btn,
+.contact-btn {
+    transition: 0.3s;
+}
+
+.btn:hover,
+.contact-btn:hover {
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* AEVON Premium Animation End */
+/* AEVON Logo Design Start */
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 6px;
+    color: var(--text);
+}
+
+.logo span {
+    color: #00ffff;
+}
+
+
+/* Logo Hover Effect */
+
+.logo:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* AEVON Logo Design End */
+/* AEVON Future Products Design Start */
+
+.products {
+    text-align: center;
+}
+
+.product-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    width: 250px;
+    padding: 30px;
+    background: var(--card);
+    border-radius: 20px;
+    border: 1px solid #333;
+    transition: 0.4s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    border-color: #00ffff;
+}
+
+.product-card p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* AEVON Future Products Design End */
+/* AEVON Why Choose Us Design Start */
+
+.why {
+    text-align: center;
+}
+
+.why-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.why-card {
+    width: 250px;
+    padding: 30px;
+    background: var(--card);
+    border-radius: 20px;
+    border: 1px solid #333;
+    transition: 0.4s;
+}
+
+.why-card:hover {
+    transform: translateY(-10px);
+    border-color: #00ffff;
+}
+
+.why-card p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* AEVON Why Choose Us Design End */
+/* AEVON Hero Premium Glow Start */
+
+header {
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: #00ffff;
+    filter: blur(120px);
+    opacity: 0.25;
+    top: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header h1,
+header p,
+header .btn {
+    position: relative;
+    z-index: 1;
+}
+
+/* AEVON Hero Premium Glow End */
+/* AEVON Mission Design Start */
+
+.mission {
+    text-align: center;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    background: var(--card);
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+.mission p {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* AEVON Mission Design End */
+/* AEVON Founder Message Design Start */
+
+.founder {
+    text-align: center;
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #0d0d0d;
+    border-radius: 25px;
+    border: 1px solid #333;
+}
+
+.founder p {
+    color: #ddd;
+    font-size: 20px;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+.founder h3 {
+    margin-top: 25px;
+    color: var(--text);
+}
+
+/* AEVON Founder Message Design End */
+/* AEVON Statistics Design Start */
+
+.stats {
+    text-align: center;
+}
+
+.stats-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    width: 200px;
+    padding: 30px;
+background: var(--card);
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+.stat-card h3 {
+    font-size: 35px;
+    margin: 0;
+    color: var(--text);
+}
+
+.stat-card p {
+color: var(--muted);
+}
+
+/* AEVON Statistics Design End */
+/* AEVON FAQ Design Start */
+
+.faq {
+    text-align: center;
+}
+
+.faq-box {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-card {
+    background: var(--card);
+    padding: 25px;
+    margin: 15px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    text-align: left;
+}
+
+.faq-card h3 {
+    color: var(--text);
+}
+
+.faq-card p {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* AEVON FAQ Design End */
+/* AEVON Footer Upgrade Start */
+
+.social {
+    margin: 25px 0;
+}
+
+.social a {
+color: var(--text);
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+.social a:hover {
+    color: #00ffff;
+}
+
+
+/* Footer Mobile Fix */
+
+@media(max-width:768px){
+
+    .social a {
+        display: block;
+        margin: 15px;
+    }
+
+}
+
+/* AEVON Footer Upgrade End */
+/* AEVON Loading Animation Start */
+
+#loader {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: hideLoader 3s forwards;
+}
+
+#loader h1 {
+    color: var(--text);
+    font-size: 60px;
+    letter-spacing: 10px;
+    animation: logoPulse 1.5s infinite;
+}
+
+
+@keyframes logoPulse {
+
+    0% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.4;
+    }
+
+}
+
+
+@keyframes hideLoader {
+
+    0% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+}
+
+/* AEVON Loading Animation End */
+/* AEVON Logo Image Design Start */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* AEVON Logo Image Design End */
+/* AEVON Contact Form Design Start */
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+input,
+textarea {
+    padding: 15px;
+    background: var(--card);
+    border: 1px solid #333;
+    color: var(--text);
+    border-radius: 10px;
+}
+
+
+textarea {
+    height: 120px;
+}
+
+
+button {
+    padding: 15px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+
+button:hover {
+    background: #00ffff;
+}
+
+/* AEVON Contact Form Design End */
+/* AEVON Mobile Menu Start */
+
+.menu-btn {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+@media(max-width:768px){
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+}
+
+/* AEVON Mobile Menu End */
+/* AEVON Hero Upgrade Start */
+
+.hero-content {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+
+.hero-content h1 {
+    font-size: 90px;
+    letter-spacing: 15px;
+}
+
+
+.hero-content h2 {
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+
+.hero-content p {
+    max-width: 600px;
+    font-size: 20px;
+    color: #ccc;
+}
+
+
+@media(max-width:768px){
+
+    .hero-content h1 {
+        font-size: 55px;
+    }
+
+    .hero-content h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* AEVON Hero Upgrade End */
+/* AEVON Career Design Start */
+
+.career {
+    text-align: center;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 45px;
+    background: var(--card);
+    border-radius: 25px;
+    border: 1px solid #333;
+}
+
+
+.career p {
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+.career .btn {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* AEVON Career Design End */
+/* AEVON Legal Links Start */
+
+.legal-links a {
+
+    color: #aaa;
+    text-decoration: none;
+    margin: 10px;
+
+}
+
+
+.legal-links a:hover {
+
+    color: #00ffff;
+
+}
+
+/* AEVON Legal Links End */
+/* Why AEVON Section Start */
+
+.why-aevon{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.feature-card{
+    width:280px;
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #333;
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--primary);
+}
+
+.feature-card h3{
+    margin-bottom:15px;
+}
+
+/* Why AEVON Section End */
+footer{
+    text-align:center;
+    padding:40px 20px;
+    background:#0b0b0b;
+    color:#ccc;
+    margin-top:60px;
+}
+
+footer h3{
+    color:#fff;
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:8px 0;
+}
+.future-products{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.product-grid{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.product-card{
+    width:300px;
+    background:var(--card);
+    padding:25px;
+    border-radius:16px;
+    border:1px solid #333;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+    border-color:var(--primary);
+}
+/* Smooth Hover Animation */
+
+a,
+button,
+.btn,
+.feature-card,
+.product-card{
+    transition:all 0.3s ease;
+}
+
+.feature-card:hover,
+.product-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,255,255,.2);
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+nav ul li a:hover{
+    color:var(--primary);
+}
+.hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:70px;
+    letter-spacing:8px;
+    margin-bottom:15px;
+}
+
+.hero h2{
+    font-size:30px;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    color:var(--muted);
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    background:var(--primary);
+    color:#000;
+    font-weight:bold;
+}
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:60px 20px;
+}
+
+.stat-box{
+    width:220px;
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid #333;
+}
+
+.stat-box h2{
+    font-size:40px;
+    color:var(--primary);
+    margin-bottom:10px;
+}
+.cta{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.cta h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:0 auto 30px;
+    color:var(--muted);
+    line-height:1.8;
+}
+/* Active Navigation */
+
+nav ul li a{
+    position:relative;
+    transition:.3s;
+}
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:var(--primary);
+    transition:.3s;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after{
+    width:100%;
+}
+/* Premium Glass Effect */
+
+.feature-card,
+.product-card,
+.stat-box{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+}
+#topBtn{
+    display:none;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:99;
+    border:none;
+    outline:none;
+    background:#00c6ff;
+    color:#fff;
+    cursor:pointer;
+    padding:15px 18px;
+    border-radius:50%;
+    font-size:18px;
+    transition:.3s;
+}
+
+#topBtn:hover{
+    background:#0072ff;
+}
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#050505;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+#loader h1{
+    color:#00c6ff;
+    font-size:50px;
+    letter-spacing:8px;
+}
+/* Animated Background */
+
+body{
+    background:linear-gradient(-45deg,#050505,#0b0b0b,#101820,#050505);
+    background-size:400% 400%;
+    animation:bgAnimation 15s ease infinite;
+}
+
+@keyframes bgAnimation{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+/* Scroll Reveal */
+
+.reveal{
+    opacity:0;
+    transform:translateY(60px);
+    transition:all 0.8s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+/* Text Selection */
+
+::selection{
+    background:#00c6ff;
+    color:#ffffff;
+}
+
+::-moz-selection{
+    background:#00c6ff;
+    color:#ffffff;
+}
+/* Custom Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00c6ff;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#0072ff;
+}
+.services{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.service-grid{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.service-card{
+    width:300px;
+    padding:25px;
+    border-radius:18px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    transition:.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+}
